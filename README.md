@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Fatoumata (Tima) Sidibé!
+# 👋 Hi, I'm Fatoumata Dite Tima Sidibé!
 
 🎓 **Master's student in Data Science & AI** at Université de Tours, France.
 
